@@ -49,4 +49,5 @@ coverage.xml
 docs/_build/
 
 # Custom
-.env
+config.bat
+node_modules
